@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "jsx": "react-jsx",
+    "types": ["bun", "react"],
+    "paths": {
+      "@northgraindata/dsui-ui": [
+        "./node_modules/@northgraindata/dsui-adapter-sdk/src/ui/index.tsx"
+      ]
+    }
+  },
+  "include": ["src", "test"]
+}
