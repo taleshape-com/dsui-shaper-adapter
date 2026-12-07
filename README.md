@@ -1,6 +1,6 @@
 # DSUI Shaper adapter
 
-![Shaper and DSUI](assets/shaper-x-dsui.png)
+![Shaper and DSUI](assets/shaper-x-dsui.jpg)
 
 Connect [DSUI](https://dsui.northgraindata.com) to a [Shaper](https://taleshape.com/shaper) server.
 Browse, edit and share dashboards, watch tasks, and run SQL from the DSUI workspace.
