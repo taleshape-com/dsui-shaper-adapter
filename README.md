@@ -17,8 +17,6 @@ adapters:
   shaper:
     source: git
     repository: "git+https://github.com/taleshape-com/dsui-shaper-adapter"
-    commit: "<full-sha>"
-    integrity: "sha384-..."
 
 services:
   - id: shaper
